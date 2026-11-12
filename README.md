@@ -9,7 +9,6 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-38bdf8?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-gray?style=flat-square)
-[![Netlify Status](https://api.netlify.com/api/v1/badges/36d489ec-c88e-4606-908e-e068fee7f83f/deploy-status?branch=main)](https://app.netlify.com/projects/json-visualizer-studio/deploys?branch=main)
 
 ---
 
